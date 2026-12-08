@@ -6,6 +6,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+## [1.4.0] - 2026-12-08
 ### Update
 - Improve Scene dropdown
 
@@ -34,7 +35,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - gitignore
 - Initial commit
 
-[Unreleased]: https://github.com/1mbitshorde/ToolSystem/compare/1.3.0...main
+[Unreleased]: https://github.com/1mbitshorde/ToolSystem/compare/1.4.0...main
+[1.4.0]: https://github.com/1mbitshorde/ToolSystem/tree/1.4.0/
 [1.3.0]: https://github.com/1mbitshorde/ToolSystem/tree/1.3.0/
 [1.2.1]: https://github.com/1mbitshorde/ToolSystem/tree/1.2.1/
 [1.2.0]: https://github.com/1mbitshorde/ToolSystem/tree/1.2.0/
