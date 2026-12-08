@@ -6,6 +6,9 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+### Update
+- Improve Scene dropdown
+
 ## [1.3.0] - 2026-04-29
 ### Added
 - Rename the selected Assets by enumerate them
